@@ -57,16 +57,16 @@ jobs:
             cp build/client/index.html build/client/404.html
           fi
 
-      - name: Promote prerendered page to site root
-        # With a basename, the pre-rendered HTML lands in
-        # build/client/<basename>/. Serve it at the root URL for a fast
-        # first paint and SEO, keeping the SPA shell as the 404 fallback.
-        env:
-          BASE_PATH: /
-        # run: |
-        #   if [ -d "build/client" ]; then
-        #     cp "build/client/index.html" build/client/index.html
-        #   fi
+      # - name: Promote prerendered page to site root
+      #   # With a basename, the pre-rendered HTML lands in
+      #   # build/client/<basename>/. Serve it at the root URL for a fast
+      #   # first paint and SEO, keeping the SPA shell as the 404 fallback.
+      #   env:
+      #     BASE_PATH: /${{ github.event.repository.name }}/
+      #   run: |
+      #     if [ -d "build/client${BASE_PATH%/}" ]; then
+      #       cp "build/client${BASE_PATH%/}/index.html" build/client/index.html
+      #     fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
