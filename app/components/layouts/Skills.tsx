@@ -33,6 +33,7 @@ export function Skills() {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 place-items-center">
           {Object.keys(userData.techStack).map((tech) => (
             <TechStackCard
+              key={tech}
               className="mt-8"
               icon={
                 <div className="w-8 h-8 flex items-center justify-center gap-1 bg-primary rounded">

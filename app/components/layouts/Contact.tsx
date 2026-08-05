@@ -5,8 +5,8 @@ import * as userData from '~/content/data/user.json'
 
 export function Contact() {
   return (
-    <div id="contact" className="max-w-6xl mx-auto min-h-screen overflow-hidden flex items-center justify-center flex-wrap gap-10 px-8 pt-20 pb-4">
-      <div className="space-y-8 flex-1 text-on-background">
+    <div id="contact" className="max-w-6xl w-full mx-auto min-h-screen overflow-hidden flex items-center justify-center flex-wrap gap-10 px-8 pt-20 pb-4">
+      <div className="space-y-8 flex-1 max-w-full text-on-background">
         <h2 className="text-headline-lg-mobile sm:text-headline-lg text-on-background">
           Let's build something remarkable.
         </h2>

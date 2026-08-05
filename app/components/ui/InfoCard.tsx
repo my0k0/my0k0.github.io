@@ -14,10 +14,10 @@ export function InfoCard({ label, icon: Icon, value, className, ...props }: Info
         {Icon}
       </div>
       <div className="flex flex-col gap-2">
-        <span className="inline-block uppercase text-sm text-on-surface-variant font-medium tracking-wider">
+        <span className="inline-block uppercase sm:text-sm text-xs text-on-surface-variant font-medium tracking-wider">
           {label}
         </span>
-        <span className="inline-block text-3xl text-on-background font-medium tracking-tight">
+        <span className="inline-block sm:text-3xl text-lg text-on-background font-medium tracking-tight">
           {value}
         </span>
       </div>
