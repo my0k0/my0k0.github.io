@@ -43,9 +43,10 @@ jobs:
       - name: Build
         run: pnpm run build
         env:
-          # Project pages are served from /<repo>/. For a user/org page
-          # (https://<user>.github.io), set BASE_PATH: "/" instead.
-          BASE_PATH: /
+          # A repo named <user>.github.io is a user/org page and is served
+          # from the site root; any other repo is a project page served from
+          # /<repo>/. BASE_PATH must match `base`/`basename` in the config.
+          BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
 
       - name: Add SPA fallback for unknown paths
         # Lets GitHub Pages serve the app shell (404.html) instead of a
@@ -53,20 +54,7 @@ jobs:
         run: |
           if [ -f build/client/__spa-fallback.html ]; then
             cp build/client/__spa-fallback.html build/client/404.html
-          elif [ -f build/client/index.html ]; then
-            cp build/client/index.html build/client/404.html
           fi
-
-      # - name: Promote prerendered page to site root
-      #   # With a basename, the pre-rendered HTML lands in
-      #   # build/client/<basename>/. Serve it at the root URL for a fast
-      #   # first paint and SEO, keeping the SPA shell as the 404 fallback.
-      #   env:
-      #     BASE_PATH: /${{ github.event.repository.name }}/
-      #   run: |
-      #     if [ -d "build/client${BASE_PATH%/}" ]; then
-      #       cp "build/client${BASE_PATH%/}/index.html" build/client/index.html
-      #     fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
