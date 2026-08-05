@@ -45,7 +45,7 @@ jobs:
         env:
           # Project pages are served from /<repo>/. For a user/org page
           # (https://<user>.github.io), set BASE_PATH: "/" instead.
-          BASE_PATH: /${{ github.event.repository.name }}/
+          BASE_PATH: /
 
       - name: Add SPA fallback for unknown paths
         # Lets GitHub Pages serve the app shell (404.html) instead of a
@@ -62,7 +62,7 @@ jobs:
         # build/client/<basename>/. Serve it at the root URL for a fast
         # first paint and SEO, keeping the SPA shell as the 404 fallback.
         env:
-          BASE_PATH: /${{ github.event.repository.name }}/
+          BASE_PATH: /
         run: |
           if [ -d "build/client${BASE_PATH%/}" ]; then
             cp "build/client${BASE_PATH%/}/index.html" build/client/index.html
