@@ -1,0 +1,42 @@
+{
+  "navigation": {
+    "sections": [
+      "hero",
+      "about",
+      "skills",
+      "experiences",
+      "contact"
+    ]
+  },
+  "socialPlatforms": {
+    "github": {
+      "name": "GitHub",
+      "baseUrl": "https://github.com",
+      "description": "Open source contributions & projects",
+      "username": "my0k0"
+    },
+    "linkedin": {
+      "name": "LinkedIn",
+      "baseUrl": "https://linkedin.com",
+      "description": "Professional network & experience",
+      "username": ""
+    }
+  },
+  "websiteTypes": {
+    "portfolio": {
+      "name": "Portfolio",
+      "description": "Personal website and projects"
+    },
+    "cv": {
+      "name": "CV/Resume",
+      "description": "Professional resume and experience"
+    },
+    "socialVisibility": {
+      "primary": ["github", "linkedin", "email"],
+      "hidden": ["facebook"]
+    }
+  },
+  "ui": {
+    "copyright": "© 2026 {name}"
+  }
+}

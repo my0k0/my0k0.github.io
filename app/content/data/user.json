@@ -1,0 +1,67 @@
+{
+  "username": "myoko",
+  "name": "Myo Ko Aung",
+  "info": "I craft high-performance digital experiences where code meets design. Specialized in building scalable applications with modern technologies and a user-centric approach.",
+  "title": "Senior Software Engineer",
+  "description": "Building the future of the web",
+  "tagline": "I build web, desktop and anything.",
+  "yearsOfExperience": "3+",
+  "email": "komyo.asia021@gmail.com",
+  "location": "Yangon, Myanmar",
+  "skills": ["TypeScript", "React", "Next.js", "TanStack", "Axum", "Dioxus"],
+  "websites": {
+    "portfolio": "https://myoko.rs"
+  },
+  "social": {
+    "github": null,
+    "linkedin": null,
+    "twitter": null,
+    "facebook": null
+  },
+  "about": {
+    "moto": "The best way to predict the future is to build it, one pixel and one line of code at a time."
+  },
+  "techStack": {
+    "frontend": [
+      ["React/Next.js", 80],
+      ["Tailwind CSS", 80],
+      ["TypeScript", 90]
+    ],
+    "backend": [
+      ["Node.js/Express", 80],
+      ["PostgresSQL", 80],
+      ["Axum/Rust", 50]
+    ],
+    "infrastructure": [
+      ["AWS/Vercel", 50],
+      ["Docker", 50],
+      ["CI/CD Pipeline", 60]
+    ]
+  },
+  "experiences": [
+    {
+      "period": "December 2025 – Present",
+      "title": "Frontend Developer",
+      "company": "PassionGeek Myanmar",
+      "description": "Architected and scaled inventory and supplier portals using React, Next.js, and TypeScript, optimizing data-dense dashboards with virtualization and real-time state management.",
+      "present": true
+    },
+    {
+      "period": "August 2023 – November 2025",
+      "title": "Associate Full-Stack Developer",
+      "company": "Partner Associates Intl Co., Ltd",
+      "description": "Architected and engineered cloud-ready microservices for core financial modules, including double-entry ledgers and Chart of Accounts. Scaled multi-account transaction workflows and orchestrated cross-platform Azure deployments.",
+      "present": false
+    },
+    {
+      "period": "Strategic Contract Delivery",
+      "title": "Full Stack Developer",
+      "company": "Hydro Plant Agri-Tech Co., Ltd",
+      "description": "Engineered a full-stack real-time environmental monitoring system using PHP, MySQL, and Vanilla JS. Integrated Chart.js to visualize live temperature and moisture telemetry data.",
+      "present": false
+    }
+  ],
+  "cv": {
+    "name": "Myo_Ko_Aung_CV.pdf"
+  }
+}
