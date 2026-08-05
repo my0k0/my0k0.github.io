@@ -63,10 +63,10 @@ jobs:
         # first paint and SEO, keeping the SPA shell as the 404 fallback.
         env:
           BASE_PATH: /
-        run: |
-          if [ -d "build/client${BASE_PATH%/}" ]; then
-            cp "build/client${BASE_PATH%/}/index.html" build/client/index.html
-          fi
+        # run: |
+        #   if [ -d "build/client" ]; then
+        #     cp "build/client/index.html" build/client/index.html
+        #   fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
