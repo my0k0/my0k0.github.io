@@ -32,8 +32,8 @@ export default function Home() {
 function Hero() {
   return (
     <section className="hero" id="top">
-      <div className="avatar reveal" aria-hidden="true">
-        <span>{profile.initials}</span>
+      <div className="avatar reveal">
+        <img src={profile.avatar} alt={`Portrait of ${profile.name}`} width={96} height={96} />
       </div>
       <p className="status reveal">
         <span className="dot" /> Currently at {profile.currentCompany}
