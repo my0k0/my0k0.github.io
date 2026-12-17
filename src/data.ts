@@ -3,7 +3,6 @@
 export const profile = {
   name: "Myo Ko Aung",
   initials: "MK",
-  avatar: `${import.meta.env.BASE_URL}avatar.webp`,
   role: "Full Stack Developer",
   location: "Myanmar",
   currentCompany: "A2000 Myanmar Co., Ltd",

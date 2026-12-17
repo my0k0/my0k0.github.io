@@ -129,7 +129,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
   box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--accent), 0 12px 40px var(--glow);
 }
-.avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
 .status {
   display: inline-flex; align-items: center; gap: 8px;
   font-size: 0.82rem; color: var(--text-soft);
