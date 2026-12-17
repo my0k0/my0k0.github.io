@@ -1,13 +1,8 @@
-import { reactRouter } from "@react-router/dev/vite";
-import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
 export default defineConfig({
-  // GitHub Pages serves project sites from /<repo>/.
-  // The deploy workflow sets BASE_PATH; default is "/" (local dev, user pages).
-  base: process.env.BASE_PATH ?? "/",
-  plugins: [tailwindcss(), reactRouter(), tailwindcss()],
-  resolve: {
-    tsconfigPaths: true,
-  },
+  // BASE_PATH lets the same build work at my0k0.github.io/ or at a /repo-name/ subpath
+  base: process.env.BASE_PATH || "/",
+  plugins: [react()],
 });

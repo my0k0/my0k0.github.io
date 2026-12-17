@@ -1,7 +1,5 @@
-.DS_Store
-.env
-/node_modules/
-
-# React Router
-/.react-router/
-/build/
+node_modules
+dist
+*.tsbuildinfo
+# private: CV with phone number and salary
+docs/

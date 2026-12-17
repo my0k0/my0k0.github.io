@@ -1,87 +1,39 @@
-# Welcome to React Router!
+# Myo Ko Aung — Portfolio
 
-A modern, production-ready template for building full-stack React applications using React Router.
+React + Vite + TypeScript portfolio with a Markdown blog.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
-
-## Features
-
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
-
-## Getting Started
-
-### Installation
-
-Install the dependencies:
+## Run
 
 ```bash
 npm install
+npm run dev       # http://localhost:5173
+npm run build     # production build in dist/
 ```
 
-### Development
+## Edit content
 
-Start the development server with HMR:
+- **Profile, experience, projects, skills, education:** `src/data.ts`
+- **Styles / colors:** `src/styles.css` (theme tokens at the top)
 
-```bash
-npm run dev
-```
+## Write a blog post
 
-Your application will be available at `http://localhost:5173`.
+Add a Markdown file to `src/posts/`. The file name becomes the URL (`my-post.md` → `/blog/my-post`).
 
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
+```md
+---
+title: My new post
+date: 2026-12-20
+description: One-line summary shown in the list
+tags: react, typescript
+draft: false
 ---
 
-Built with ❤️ using React Router.
+Your content in **Markdown** (tables, code blocks and task lists supported).
+```
+
+Posts with `draft: true` show only in `npm run dev`, not in the production build.
+
+## Deploy
+
+Works on Vercel or Netlify out of the box (`vercel.json` and `public/_redirects` handle `/blog/...` routes on refresh).
+Build command `npm run build`, output folder `dist`.
