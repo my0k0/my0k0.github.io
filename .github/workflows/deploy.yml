@@ -33,8 +33,6 @@ jobs:
             export BASE_PATH=/${{ github.event.repository.name }}/
           fi
           npm run build
-          # GitHub Pages has no SPA rewrites: serve the app for unknown paths like /blog/my-post
-          cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
